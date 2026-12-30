@@ -1,0 +1,17 @@
+name: bootstrap
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o muroorkit-src.zip
+          rm muroorkit-src.zip .github/workflows/bootstrap.yml
+          git config user.name "Fahad Alanazi"
+          git config user.email "441050973@std.psau.edu.sa"
+          git add -A
+          git commit -m "MuroorKit 0.3.0"
+          git push
