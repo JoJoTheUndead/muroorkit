@@ -8,8 +8,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o muroorkit-src.zip
-          rm muroorkit-src.zip .github/workflows/bootstrap.yml
+          unzip -o muroorkit-src2.zip
+          rm -f muroorkit-src.zip muroorkit-src2.zip .github/workflows/bootstrap.yml
           git config user.name "Fahad Alanazi"
           git config user.email "441050973@std.psau.edu.sa"
           git add -A
