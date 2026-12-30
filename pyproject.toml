@@ -1,0 +1,23 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="muroorkit"
+version="0.3.0"
+description="Traffic engineering helpers for Saudi/Gulf context: median U-turns, mosque peaks, Hajj crowds, heat pedestrians. Arabic-first companion to CivilKit."
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+authors=[{name="Fahad Alanazi"}]
+keywords=["traffic-engineering","transportation","saudi","median-u-turn","signal-timing"]
+classifiers=["Development Status :: 3 - Alpha","Intended Audience :: Education","License :: OSI Approved :: MIT License","Programming Language :: Python :: 3","Topic :: Scientific/Engineering"]
+[project.optional-dependencies]
+plot=["matplotlib"]
+[project.urls]
+Homepage="https://github.com/JoJoTheUndead/muroorkit"
+Repository="https://github.com/JoJoTheUndead/muroorkit"
+Issues="https://github.com/JoJoTheUndead/muroorkit/issues"
+[project.scripts]
+muroorkit="muroorkit.cli:main"
+[tool.setuptools]
+packages=["muroorkit"]
